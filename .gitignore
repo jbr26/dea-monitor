@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+
+# Database & logs (local state)
+*.db
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+.venv/

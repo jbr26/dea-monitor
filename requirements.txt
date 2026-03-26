@@ -1,0 +1,8 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+apscheduler>=3.10
+python-dotenv>=1.0
+pytz>=2024.1
+# Alert providers (install the ones you use):
+twilio>=9.0          # Twilio SMS
